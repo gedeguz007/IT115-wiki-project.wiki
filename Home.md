@@ -1,2 +1,2 @@
-Welcome to the IT115-wiki-project wiki for Team Kuro Neko!
-Our topic is (topic and brief description)
+Welcome to the IT115 A2: Wiki Group 2 Wiki
+Our topic is Trends in Artificial Intelligence in 2020
