@@ -1,20 +1,5 @@
 # Increased Accuracy and Availability of Data will Improve AI Resulting In More Devices That Will Run AI-powered Technology
-## How to Improve Data Accuracy?
-Data quality management is the key to AI’s success. It is important that one understands the effect of data accuracy problems and takes steps to solve them. Some of the key ways in which data accuracy rates can be improved are listed here -
-Inaccurate Data Sources
-Companies should identify the right data sources, both internally and externally, to improve the quality of incoming data. Incorrect data may result from migration of data from one database to another, presence of incorrect values, or even time-bound data changes. It is important to identify the cause for incorrect data and try to fix it.
-Set Data Quality Goals
-It is important that firms set realistic goals towards improving overall data quality. The top management needs to understand the basic problems which are plaguing their data accuracy and set realistic goals for the data entry specialist team. They should be examined based on efficient data capturing, data entry, and effective coding.
-Avoid Overloading
-A manager must ensure that the data entry team is not under pressure to deliver expected results from the get go. If data entry specialists are overloaded with work, they can become tired and that can result in data entry errors. If there is more work it is a good option to delegate some of the work to others in the data entry team, or span it over the course of multiple weeks.
-Review the Data
-Reviewing is an efficient way to check the correctness of the data. Companies must incorporate an efficient way to review and double check the data entered. It is always beneficial to hire a team of quality assurance professionals who can review the data and help in reducing the data errors to a large extent.
-Automate Error Reports
-Making use of advanced software is always a plus point for any company. Generating automated error reports is a common practice among leading companies today. This is especially beneficial when you are entering the same kind of data for a project.
-Adopt Accuracy Standards
-Companies must adopt highly robust data entry quality standards such as matching, geo-coding, data monitoring, data profiling, linking, etc. This ensures that the data entered conforms to pre-defined data standards which in turn help in improving the data quality.
-Have a Good Work Environment
-Having a good and healthy work environment helps the employees make lesser mistakes and therefore has a direct impact on data accuracy. Companies need to provide a healthy work environment to their data entry professionals which help in retaining their focus.
+## 
 1.   Open your phone with face ID
 One of the first things many people do each morning is to reach for their smartphones. And, when your device gets unlocked using biometrics such as with face ID, it's using artificial intelligence to enable that functionality. Apple’s FaceID can see in 3D. It lights up your face and places 30,000 invisible infrared dots on it and captures an image. It then uses machine learning algorithms to compare the scan of your face with what it has stored about your face to determine if the person trying to unlock the phone is you or not. Apple states the chance of fooling FaceID is one in a million.  
 2.   Social media
