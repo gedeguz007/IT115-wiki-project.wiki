@@ -1,4 +1,4 @@
-# Increased Accuracy and Availability of Data will Improve AI While More Devices Will Run AI-powered Technology
+# Increased Accuracy and Availability of Data will Improve AI Resulting In More Devices That Will Run AI-powered Technology
 ## How to Improve Data Accuracy?
 Data quality management is the key to AI’s success. It is important that one understands the effect of data accuracy problems and takes steps to solve them. Some of the key ways in which data accuracy rates can be improved are listed here -
 Inaccurate Data Sources
