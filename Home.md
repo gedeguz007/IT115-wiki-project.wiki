@@ -4,7 +4,7 @@ Artificial Intelligence has permeated throughout our modern lives. While we migh
 
 * Monitoring and refinement of business processes AND real time personalization
 * [Increasing accuracy and availability of data AND utilization of AI in more devices](https://github.com/gedeguz007/IT115-wiki-project/wiki/Page-2) 
-* Increases in Human-AI cooperation AND AI increasingly on the "edge"
+* [Increases in Human-AI cooperation AND AI increasingly on the "edge"](https://github.com/Hjr1993331/IT115/wiki/Page-3) 
 * AI increasingly used in the creation of media entertainment AND cybersecurity
 * Subtle interactions with AI AND increased recognition by AI
 
