@@ -2,3 +2,6 @@
 ## Trends to Watch For in Artificial Intelligence
 Artificial Intelligence has permeated throughout our modern lives. While we might think that AI is at least a few years away from having considerable effects on our lives, the truth is that it is already having significant impacts to our decisions and day-to-day lives. Here are the upcoming trends to watch for in AI:
 
+* Monitoring and refinement of business processes AND real time personalization
+* Increasing accuracy and availability of data AND utilization of AI in more devices
+
