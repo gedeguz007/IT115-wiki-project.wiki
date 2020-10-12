@@ -1,3 +1,4 @@
 # Welcome to the IT115 A2: Wiki Group 2 Wiki!
 ## Trends to Watch For in Artificial Intelligence
+Artificial Intelligence has permeated throughout our modern lives. While we might think that AI is at least a few years away from having considerable effects on our lives, the truth is that it is already having significant impacts to our decisions and day-to-day lives. Here are the upcoming trends to watch for in AI:
 
