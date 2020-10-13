@@ -4,4 +4,4 @@
 * [Accuracy, Availability, and Utilization](https://github.com/gedeguz007/IT115-wiki-project/wiki/Accuracy,-availability,-and-utilization-of-Artificial-Intelligence)
 * [Increases in Human-AI cooperation and AI increasingly on the "edge"](https://github.com/Hjr1993331/IT115/wiki/Increases-in-Human-AI-cooperation-AND-AI-increasingly-on-the-%22edge%22) 
 * AI increasingly used in the creation of media entertainment AND cybersecurity
-* [Subtle interactions with AI AND increased recognition by AI](https://github.com/gulch2k/IT-115-AI-WIKI/wiki/Most-of-Us-Will-Cooperate-with-AI,-Maybe-Even-Without-Knowing-It.)
+* [Subtle interactions with AI AND increased recognition by AI](https://github.com/gulch2k/IT-115-AI-WIKI/wiki/Subtle-interactions-with-AI-AND-increased-recognition-by-AI)
