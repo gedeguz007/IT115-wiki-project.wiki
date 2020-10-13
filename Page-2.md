@@ -7,4 +7,4 @@ As the hardware and expertise needed to deploy AI become cheaper and more availa
 In this new decade, the cost of hardware and software will continue to fall and AI tools will increasingly be embedded into our vehicles, household appliances, and workplace tools. You can see it in home security systems by Ring, Nest, and Arlo. AI has been implanted in Tesla's Autopilot System in their automobiles while other auto manufacturers also have some form of it in their own products. Artificial Intelligence will be augmented by technology such as virtual and augmented reality displays, and coalescing with paradigms like the cloud and Internet of Things, this decade will see more and more devices of every shape and size starting to think and learn for themselves. 
 
 
-[homepage](https://github.com/gedeguz007/IT115-wiki-project/wiki)
+[<--back to homepage](https://github.com/gedeguz007/IT115-wiki-project/wiki)
