@@ -1,1 +1,0 @@
-(https://www.bing.com/images/blob?bcid=T-.j4wH6BegBJvatUSRI3OSuFo-r.....zM)
