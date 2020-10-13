@@ -9,6 +9,6 @@
 ##### AI increasingly used in the creation of media entertainment AND cybersecurity (Page 6)
 ##### Subtle interactions with AI AND increased recognition by AI (Page 7)
 
-[<---back to Homepage](https://github.com/gedeguz007/IT115-wiki-project/wiki)
+[<---back to Home](https://github.com/gedeguz007/IT115-wiki-project/wiki)
 
 
