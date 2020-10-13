@@ -1,7 +1,7 @@
 
 # Contents
 
-##### Home [Page 1]
+##### Home [Page 1](https://github.com/gedeguz007/IT115-wiki-project/wiki)
 ##### Monitoring and refinement of business processes AND real time personalization [Page 2]
 ##### Increasing accuracy and availability of data AND utilization of AI in more devices [Page 3](https://github.com/gedeguz007/IT115-wiki-project/wiki/Accuracy,-availability,-and-utilization-of-Artificial-Intelligence)
 ##### Increases in Human-AI cooperation AND AI increasingly on the "edge" [Page 4]
