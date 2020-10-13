@@ -1,1 +1,0 @@
-Monitoring and refinement of business processes AND real time personalization
