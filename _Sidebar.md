@@ -1,1 +1,1 @@
-Sample Sidebar
+[Home](https://github.com/gedeguz007/IT115-wiki-project/wiki)
